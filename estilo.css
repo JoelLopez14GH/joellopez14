@@ -1,0 +1,177 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+#contenedor{
+    width: 50%;
+    margin: 25px auto;
+    border: 1px solid grey;
+    background-image: url(imagenes/fondo.jpg);
+}
+
+#cabecera{
+    margin: 10px;
+    padding: 10px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.linea{
+    border: none;
+    height: 2px;
+    background-color: black;
+    margin: 20px;
+}
+
+.cabeza img{
+    width: 150px;
+    border-radius: 100px;
+}
+
+.cabeza h1{
+    background-color: white;
+    text-shadow: 4px 5px 6px;
+    color: rgb(52, 147, 241);
+}
+
+#titulo{
+    margin: 20px;
+}
+
+#hcj{
+    color: rgb(120, 126, 132);
+    margin: 20px;
+}
+
+.negro{
+    color: black;
+}
+
+#contenido{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 10px;
+    padding: 10px;
+}
+
+.program img{
+    width: 40%;
+    display: block;
+    margin: auto;
+}
+
+.program{
+    border: 3px solid gray;
+    margin: 6px;
+}
+
+.program h2{
+    text-align: center;
+    margin: 5px;
+    color: white;
+    font-size: 20px;
+}
+
+.program p{
+    color: rgb(73, 77, 81);
+}
+
+.uno{
+    background-color: rgb(255, 236, 236);
+}
+
+.dos{
+    background-color: rgb(234, 235, 253);
+}
+
+.tres{
+    background-color: rgb(240, 255, 245);
+}
+
+#html{
+    background-color: orangered;
+    padding: 8px;
+}
+#css{
+    background-color: rgb(38, 102, 222);
+    padding: 8px;
+}
+#java{
+    background-color: rgb(50, 211, 10);
+    padding: 8px;
+}
+.program p{
+    text-align: justify;
+    margin: 10px;
+}
+
+#contenido2{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin: 10px;
+    padding: 10px;
+}
+
+.web{
+    border: 3px solid grey;
+    margin: 6px;
+    background-color: white;
+}
+
+.web h2{
+    text-align: center;
+    margin: 5px;
+    color: white;
+    font-size: 20px;
+}
+
+.web p{
+    text-align: justify;
+    margin: 10px;
+    color: rgb(73, 77, 81);
+}
+
+.one{
+    background-color: rgb(255, 236, 236);
+}
+
+.two{
+    background-color: rgb(234, 235, 253);
+}
+
+.three{
+    background-color: rgb(240, 255, 245);
+}
+
+#house{
+    display: block;
+    width: 50%;
+    margin: auto;
+    box-shadow: 10px 12px 15px;
+}
+
+#pie{
+    margin: 40px 20px 40px 20px;
+    text-align: center;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 3px 3px 6px;
+    color: rgb(120, 126, 132);
+}
+
+#sub{
+    margin: 10px;
+    width: 145px;
+    background-color: white;
+    margin-left: auto;
+    text-align: center;
+}
